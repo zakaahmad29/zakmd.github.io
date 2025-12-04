@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaka Ahmed, MD — Vascular Neurology & Stroke Research</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Baskerville', 'Garamond', 'Georgia', serif;
+            background: #faf9f7;
+            color: #1a1a1a;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Organic accent elements */
+        .accent-line {
+            position: absolute;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4a574, transparent);
+            animation: breathe 4s ease-in-out infinite;
+        }
+        
+        @keyframes breathe {
+            0%, 100% { opacity: 0.3; transform: scaleX(1); }
+            50% { opacity: 0.6; transform: scaleX(1.05); }
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 60px 8%;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 750px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .eyebrow {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #8b7355;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+        
+        h1 {
+            font-size: clamp(48px, 7vw, 92px);
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: 32px;
+            letter-spacing: -1px;
+        }
+        
+        .subtitle {
+            font-size: clamp(18px, 2.5vw, 28px);
+            color: #4a4a4a;
+            font-weight: 300;
+            margin-bottom: 48px;
+            line-height: 1.5;
+        }
+        
+        .contact-info {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        
+        .contact-info a {
+            color: #8b7355;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            border-bottom-color: #8b7355;
+        }
+        
+        /* Section styling */
+        section {
+            padding: 120px 8%;
+            position: relative;
+        }
+        
+        section:nth-child(even) {
+            background: #ffffff;
+        }
+        
+        .section-header {
+            margin-bottom: 80px;
+        }
+        
+        h2 {
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 400;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        
+        .section-intro {
+            font-size: 19px;
+            color: #5a5a5a;
+            max-width: 680px;
+            line-height: 1.7;
+        }
+        
+        /* Asymmetric grid */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 48px 60px;
+            margin-top: 60px;
+        }
+        
+        .expertise-item {
+            position: relative;
+            padding-left: 28px;
+        }
+        
+        .expertise-item:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 12px;
+            height: 1px;
+            background: #d4a574;
+        }
+        
+        .expertise-item h3 {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 13px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #8b7355;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        
+        .expertise-item p {
+            font-size: 16px;
+            color: #3a3a3a;
+            line-height: 1.6;
+        }
+        
+        /* Timeline - organic asymmetry */
+        .timeline {
+            position: relative;
+            padding-left: 60px;
+            margin-top: 60px;
+        }
+        
+        .timeline-item {
+            margin-bottom: 72px;
+            position: relative;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -60px;
+            top: 5px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #d4a574;
+        }
+        
+        .timeline-year {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 8px;
+        }
+        
+        .timeline-title {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+        
+        .timeline-location {
+            font-size: 16px;
+            color: #8b7355;
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+        
+        .timeline-description {
+            font-size: 16px;
+            color: #4a4a4a;
+            line-height: 1.7;
+            max-width: 640px;
+        }
+        
+        .timeline-description ul {
+            list-style: none;
+            margin-top: 12px;
+        }
+        
+        .timeline-description li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+        
+        .timeline-description li:before {
+            content: '·';
+            position: absolute;
+            left: 0;
+            color: #d4a574;
+            font-weight: bold;
+        }
+        
+        /* Publications - editorial style */
+        .publications-list {
+            margin-top: 60px;
+            max-width: 800px;
+        }
+        
+        .publication-item {
+            padding: 32px 0;
+            border-bottom: 1px solid #e8e8e8;
+        }
+        
+        .publication-item:last-child {
+            border-bottom: none;
+        }
+        
+        .publication-title {
+            font-size: 18px;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        .publication-meta {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 13px;
+            color: #999;
+            font-style: italic;
+        }
+        
+        /* Skills - organic layout */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 60px;
+        }
+        
+        .skill-tag {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 13px;
+            padding: 12px 24px;
+            background: transparent;
+            border: 1px solid #d4a574;
+            color: #8b7355;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+        
+        .skill-tag:hover {
+            background: #8b7355;
+            color: #fff;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: #999;
+            padding: 80px 8%;
+            text-align: center;
+        }
+        
+        footer p {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+        
+        footer a {
+            color: #d4a574;
+            text-decoration: none;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 6%;
+                min-height: 90vh;
+            }
+            
+            section {
+                padding: 80px 6%;
+            }
+            
+            .timeline {
+                padding-left: 40px;
+            }
+            
+            .timeline-item:before {
+                left: -40px;
+            }
+            
+            .expertise-grid {
+                gap: 40px;
+            }
+        }
+        
+        /* Subtle scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #999;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Vascular Neurologist · Stroke Researcher</p>
+            <h1>Zaka Ahmed, MD</h1>
+            <p class="subtitle">Board-eligible neurologist dedicated to advancing stroke care through research, rapid reperfusion, and health equity in underserved populations.</p>
+            <div class="contact-info">
+                Buffalo, NY · <a href="tel:+14435253498">(443) 525-3498</a> · <a href="mailto:zakaahmad@gmail.com">zakaahmad@gmail.com</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">Scroll to Explore</div>
+    </header>
+    
+    <!-- Clinical Expertise -->
+    <section id="expertise">
+        <div class="section-header">
+            <h2>Clinical Expertise</h2>
+            <p class="section-intro">Comprehensive experience across the entire stroke continuum, from pre-hospital triage to long-term secondary prevention.</p>
+        </div>
+        
+        <div class="expertise-grid">
+            <div class="expertise-item">
+                <h3>Acute Stroke Management</h3>
+                <p>Rapid NIHSS assessment, thrombolysis eligibility determination, and LVO triage with neuro-interventional coordination for optimal patient outcomes.</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Advanced Neuroimaging</h3>
+                <p>CT/CTA/CTP analysis, ASPECTS scoring, and recognition of ICH/SAH with expertise in secondary injury mitigation strategies.</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Endovascular Therapy</h3>
+                <p>Pre-procedural evaluation, consent facilitation, peri-procedural support, and post-EVT care with TICI and mRS outcome tracking.</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Secondary Prevention</h3>
+                <p>Comprehensive etiologic workup including AF detection, carotid/intracranial atherosclerosis assessment, and hypercoagulability screening.</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Systems Optimization</h3>
+                <p>Door-to-imaging/needle protocol refinement, telestroke collaboration, and quality improvement initiatives to reduce treatment delays.</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Health Equity Focus</h3>
+                <p>Community stroke prevention outreach and translational research aimed at improving outcomes in underserved populations.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Education & Training -->
+    <section id="education">
+        <div class="section-header">
+            <h2>Education & Training</h2>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">2025 – 2026</div>
+                <div class="timeline-title">Vascular Neurology Fellowship</div>
+                <div class="timeline-location">University at Buffalo, Buffalo, NY</div>
+                <div class="timeline-description">
+                    Currently leading code strokes with rapid imaging review and evidence-based reperfusion decisions. Coordinating EVT with neuro-interventional teams and delivering comprehensive post-thrombectomy management.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2022 – 2025</div>
+                <div class="timeline-title">Neurology Residency · Chief Resident</div>
+                <div class="timeline-location">Howard University Hospital, Washington, DC</div>
+                <div class="timeline-description">
+                    <ul>
+                        <li>Managed high-volume stroke and general neurology cases including AIS, ICH, SAH, seizure/status, neuro-ID, and neuro-oncology</li>
+                        <li>Led scheduling, coverage coordination, teaching conferences, and quality initiatives as Chief Resident</li>
+                        <li>Activated and managed code strokes with NIHSS assessment and family communication</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2023 – 2025</div>
+                <div class="timeline-title">Neurology Research Fellow</div>
+                <div class="timeline-location">Johns Hopkins University</div>
+                <div class="timeline-description">
+                    Designed and analyzed studies on NIHSS sub-scores, thrombolysis, and thrombectomy outcomes. Prepared abstracts and manuscripts for peer-reviewed publication.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2021 – 2022</div>
+                <div class="timeline-title">Internal Medicine Residency (Prelim)</div>
+                <div class="timeline-location">Jersey Shore University Medical Center, Neptune, NJ</div>
+                <div class="timeline-description">
+                    Managed acute and chronic conditions across ED, ICU, and ward settings with multidisciplinary team collaboration.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2011</div>
+                <div class="timeline-title">MBBS</div>
+                <div class="timeline-location">Faisalabad Medical University, Pakistan</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Research & Publications -->
+    <section id="research">
+        <div class="section-header">
+            <h2>Research & Publications</h2>
+            <p class="section-intro">Active contributor to stroke literature with focus on neuroimaging, outcomes prediction, and quality improvement.</p>
+        </div>
+        
+        <div class="publications-list">
+            <div class="publication-item">
+                <div class="publication-title">A Case of Guillain-Barre Syndrome with Multiple Causative Factors in a Young Male</div>
+                <div class="publication-meta">Ahmed Z, et al. — Cureus, November 2023</div>
+            </div>
+            
+            <div class="publication-item">
+                <div class="publication-title">Acute MRI Findings in Non-Traumatic Intracranial Hemorrhage</div>
+                <div class="publication-meta">Poster Presentation</div>
+            </div>
+            
+            <div class="publication-item">
+                <div class="publication-title">Tele-Infectious Disease Consultation Outcomes</div>
+                <div class="publication-meta">Poster Presentation</div>
+            </div>
+            
+            <div class="publication-item">
+                <div class="publication-title">Secondary Brain Injury on ECMO Outcomes</div>
+                <div class="publication-meta">Poster Presentation</div>
+            </div>
+            
+            <div class="publication-item">
+                <div class="publication-title">MRI in Hyper-Acute Stroke — Quality Improvement Initiative</div>
+                <div class="publication-meta">Howard University Hospital, 2024-2025 — Developed workflow to incorporate rapid MRI to refine reperfusion selection and reduce treatment delays</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Clinical Research Experience -->
+    <section id="research-experience">
+        <div class="section-header">
+            <h2>Research Coordination</h2>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">2014 – 2019</div>
+                <div class="timeline-title">Clinical Research Coordinator</div>
+                <div class="timeline-location">University of Maryland Medical Center</div>
+                <div class="timeline-description">
+                    Coordinated neurocritical care trials with responsibility for IRB compliance, patient screening/consent, data integrity monitoring, and SPSS statistical analyses.
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills & Certifications -->
+    <section id="skills">
+        <div class="section-header">
+            <h2>Skills & Certifications</h2>
+        </div>
+        
+        <div class="skills-container">
+            <span class="skill-tag">ABPN Neurology Board Eligible</span>
+            <span class="skill-tag">ACLS / BLS / PALS</span>
+            <span class="skill-tag">NIHSS Assessment</span>
+            <span class="skill-tag">mRS Outcome Scoring</span>
+            <span class="skill-tag">ASPECTS Scoring</span>
+            <span class="skill-tag">TICI Grading</span>
+            <span class="skill-tag">Thrombolysis Decision-Making</span>
+            <span class="skill-tag">LVO Triage</span>
+            <span class="skill-tag">EVT Coordination</span>
+            <span class="skill-tag">Clinical Trial Management</span>
+            <span class="skill-tag">SPSS Analysis</span>
+            <span class="skill-tag">Scientific Writing</span>
+            <span class="skill-tag">Medical Education</span>
+            <span class="skill-tag">Team Leadership</span>
+            <span class="skill-tag">Multilingual (English, Hindi, Punjabi, Urdu)</span>
+        </div>
+    </section>
+    
+    <!-- Professional Memberships -->
+    <section id="memberships">
+        <div class="section-header">
+            <h2>Professional Service</h2>
+        </div>
+        
+        <div class="expertise-grid">
+            <div class="expertise-item">
+                <h3>Medical Organizations</h3>
+                <p>Stroke Research Team, Resident Research Committee at Howard University Hospital, Ahmadiyya Muslim Medical Association</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Advocacy</h3>
+                <p>Committee of Interns and Residents (CIR), Neurology Team Lead</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Public Service</h3>
+                <p>Maryland Responds Medical Reserve Corps — COVID-19 response volunteer</p>
+            </div>
+            
+            <div class="expertise-item">
+                <h3>Community Outreach</h3>
+                <p>Community stroke prevention education in underserved neighborhoods</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Zaka Ahmed, MD · <a href="mailto:zakaahmad@gmail.com">zakaahmad@gmail.com</a></p>
+    </footer>
+    
+</body>
+</html>
